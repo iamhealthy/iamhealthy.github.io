@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Kang Wu">
-<meta name="dcterms.date" content="2026-11-22">
+<meta name="dcterms.date" content="2026-12-23">
 <meta name="description" content="Completely personal opinion">
 
 <title>Some good sentences in biology – Kang Wu/吴康</title>
@@ -25,6 +25,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -337,7 +372,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
       <div>
       <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">November 22, 2026</p>
+        <p class="date">December 23, 2026</p>
       </div>
     </div>
     
@@ -386,8 +421,26 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The moka-pot-coffee image is from <a href="https://bsky.app/profile/nrennie.bsky.social/post/3mjukrwxyxs2y" class="uri">https://bsky.app/profile/nrennie.bsky.social/post/3mjukrwxyxs2y</a></p>
+<p>The image is from <a href="http://www.gansumuseum.com/home" class="uri">http://www.gansumuseum.com/home</a></p>
 </div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>img <span class="ot">&lt;-</span> <span class="st">"nutrition/maybe_good_sentences_in_biology/home_01_04.0050d19a.png"</span> <span class="sc">|&gt;</span> </span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  magick<span class="sc">::</span><span class="fu">image_read</span>()</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>img_info <span class="ot">&lt;-</span> img <span class="sc">|&gt;</span> magick<span class="sc">::</span><span class="fu">image_info</span>()</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>img_info</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>img <span class="sc">|&gt;</span> </span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  magick<span class="sc">::</span><span class="fu">image_extent</span>(</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">geometry =</span> <span class="st">"2516x968"</span>,</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">gravity =</span> <span class="st">"center"</span>,</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">color =</span> <span class="st">"white"</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span> </span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>  magick<span class="sc">::</span><span class="fu">image_write</span>(<span class="st">"nutrition/maybe_good_sentences_in_biology/home_01_04.0050d19a_extent.png"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section">2026-11</h2>
@@ -636,13 +689,13 @@ Note
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{wu2026,
   author = {Wu, Kang},
   title = {Some Good Sentences in Biology},
-  date = {2026-11-22},
+  date = {2026-12-23},
   url = {https://iamhealthy.github.io/nutrition/maybe_good_sentences_in_biology/},
   langid = {en}
 }
 </code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-wu2026" class="csl-entry quarto-appendix-citeas" role="listitem">
-Wu, Kang. 2026. <span>“Some Good Sentences in Biology.”</span> November
-22. <a href="https://iamhealthy.github.io/nutrition/maybe_good_sentences_in_biology/">https://iamhealthy.github.io/nutrition/maybe_good_sentences_in_biology/</a>.
+Wu, Kang. 2026. <span>“Some Good Sentences in Biology.”</span> December
+23. <a href="https://iamhealthy.github.io/nutrition/maybe_good_sentences_in_biology/">https://iamhealthy.github.io/nutrition/maybe_good_sentences_in_biology/</a>.
 </div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

@@ -11,7 +11,7 @@
     "href": "nutrition/To-present_bio-miscellany_Q-and-A/index.html",
     "title": "The biological-relevant questions",
     "section": "",
-    "text": "Note\n\n\n\nThe image is from https://bsky.app/profile/mag2art.bsky.social/post/3myfv32fmk222\nCode\nimg &lt;- \"nutrition/To-present_bio-miscellany_Q-and-A/dna_mito.webp\" |&gt; \n  magick::image_read()\n\nimg_info &lt;- img |&gt; magick::image_info()\nimg_info\n\nimg |&gt; \n  magick::image_extent(\n    geometry = \"10452x4000\",\n    gravity = \"center\",\n    color = \"white\"\n  ) |&gt; \n  magick::image_write(\"nutrition/To-present_bio-miscellany_Q-and-A/dna_mito_extent.webp\")"
+    "text": "Note\n\n\n\nThe image is from http://www.gansumuseum.com/home\nCode\nimg &lt;- \"nutrition/To-present_bio-miscellany_Q-and-A/202201241016081254.jpg\" |&gt; \n  magick::image_read()\n\nimg_info &lt;- img |&gt; magick::image_info()\nimg_info\n\nimg |&gt; \n  magick::image_extent(\n    geometry = \"4033x1551\",\n    gravity = \"center\",\n    color = \"white\"\n  ) |&gt; \n  magick::image_write(\"nutrition/To-present_bio-miscellany_Q-and-A/202201241016081254_extent.jpg\")"
   },
   {
     "objectID": "nutrition/To-present_bio-miscellany_Q-and-A/index.html#q1-is-there-a-website-where-we-can-check-whether-a-virus-is-a-dna-or-rna-virus-and-beyond",
@@ -144,7 +144,7 @@
     "href": "nutrition/maybe_good_sentences_beyond_biology/index.html",
     "title": "Some good sentences beyond biology",
     "section": "",
-    "text": "Note\n\n\n\nThe image/logo of this post was created following https://bsky.app/profile/piterpasma.nl/post/3mijvxe54622w."
+    "text": "Note\n\n\n\nThe image is from http://www.gansumuseum.com/home.\nCode\nimg &lt;- \"nutrition/maybe_good_sentences_beyond_biology/202201241015003338.jpg\" |&gt; \n  magick::image_read()\n\nimg_info &lt;- img |&gt; magick::image_info()\nimg_info\n\nimg |&gt; \n  magick::image_extent(\n    geometry = \"4160x1600\",\n    gravity = \"center\",\n    color = \"white\"\n  ) |&gt; \n  magick::image_write(\"nutrition/maybe_good_sentences_beyond_biology/202201241015003338_extent.jpg\")"
   },
   {
     "objectID": "nutrition/maybe_good_sentences_beyond_biology/index.html#section",
@@ -249,7 +249,7 @@
     "href": "nutrition/maybe_good_sentences_in_biology/index.html",
     "title": "Some good sentences in biology",
     "section": "",
-    "text": "Note\n\n\n\nThe moka-pot-coffee image is from https://bsky.app/profile/nrennie.bsky.social/post/3mjukrwxyxs2y"
+    "text": "Note\n\n\n\nThe image is from http://www.gansumuseum.com/home\nCode\nimg &lt;- \"nutrition/maybe_good_sentences_in_biology/home_01_04.0050d19a.png\" |&gt; \n  magick::image_read()\n\nimg_info &lt;- img |&gt; magick::image_info()\nimg_info\n\nimg |&gt; \n  magick::image_extent(\n    geometry = \"2516x968\",\n    gravity = \"center\",\n    color = \"white\"\n  ) |&gt; \n  magick::image_write(\"nutrition/maybe_good_sentences_in_biology/home_01_04.0050d19a_extent.png\")"
   },
   {
     "objectID": "nutrition/maybe_good_sentences_in_biology/index.html#section",
@@ -340,6 +340,6 @@
     "href": "nutrition.html",
     "title": "Kang Wu/吴康",
     "section": "",
-    "text": "The biological-relevant questions\n\n\n\nMiscellany\n\n\n\nThe routine questions I don’t know and the answers\n\n\n\nKang Wu\n\n\nDec 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nSome good sentences in biology\n\n\n\nsentences\n\n\n\nCompletely personal opinion\n\n\n\nKang Wu\n\n\nNov 22, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nSome good sentences beyond biology\n\n\n\nsentences\n\n\n\nCompletely personal opinion\n\n\n\nKang Wu\n\n\nDec 17, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "The biological-relevant questions\n\n\n\nMiscellany\n\n\n\nThe routine questions I don’t know and the answers\n\n\n\nKang Wu\n\n\nDec 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nSome good sentences in biology\n\n\n\nsentences\n\n\n\nCompletely personal opinion\n\n\n\nKang Wu\n\n\nDec 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nSome good sentences beyond biology\n\n\n\nsentences\n\n\n\nCompletely personal opinion\n\n\n\nKang Wu\n\n\nDec 23, 2026\n\n\n\n\n\n\nNo matching items\n Back to top"
   }
 ]
