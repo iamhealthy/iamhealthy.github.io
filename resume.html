@@ -375,37 +375,50 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
 
 
 
-<section id="background" class="level1">
-<h1>1. Background</h1>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>tibble<span class="sc">::</span><span class="fu">tribble</span>(</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="sc">~</span>Items, <span class="sc">~</span>Infos,</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Name"</span>, <span class="st">"Kang Wu/吴康/i_am_healthy"</span>,</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"E-mail"</span>, <span class="st">"wu__kang@126.com"</span>,</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"ORCID"</span>, <span class="st">"https://orcid.org/0000-0002-9024-795X"</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span> </span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  gt<span class="sc">::</span><span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="st">"images/wood_horse.jpg"</span> <span class="sc">|&gt;</span> fs<span class="sc">::</span><span class="fu">file_size</span>()</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>wood_horse <span class="ot">&lt;-</span> <span class="st">"images/wood_horse.jpg"</span> <span class="sc">|&gt;</span> </span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  magick<span class="sc">::</span><span class="fu">image_read</span>()</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>wood_horse <span class="sc">|&gt;</span> </span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  magick<span class="sc">::</span><span class="fu">image_resize</span>(<span class="st">"500x"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  magick<span class="sc">::</span><span class="fu">image_write</span>(<span class="st">"images/wood_horse_resize.png"</span>)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="st">"images/wood_horse_resize.png"</span> <span class="sc">|&gt;</span> fs<span class="sc">::</span><span class="fu">file_size</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<section id="background" class="level1">
+<h1>1. Background</h1>
+<p><a href="http://www.gansumuseum.com/home"><img src="images/wood_horse_resize.png" align="right" height="300" alt="wood_horse"></a></p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>tibble<span class="sc">::</span><span class="fu">tribble</span>(</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="sc">~</span>Items, <span class="sc">~</span>Infos,</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Name"</span>, <span class="st">"Kang Wu/吴康/i_am_healthy"</span>,</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"E-mail"</span>, <span class="st">"wu__kang@126.com"</span>,</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"ORCID"</span>, <span class="st">"https://orcid.org/0000-0002-9024-795X"</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span> </span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  gt<span class="sc">::</span><span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="chgcnvjuyr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#chgcnvjuyr table {
+<div id="ebytfbiyrz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ebytfbiyrz table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#chgcnvjuyr thead, #chgcnvjuyr tbody, #chgcnvjuyr tfoot, #chgcnvjuyr tr, #chgcnvjuyr td, #chgcnvjuyr th {
+#ebytfbiyrz thead, #ebytfbiyrz tbody, #ebytfbiyrz tfoot, #ebytfbiyrz tr, #ebytfbiyrz td, #ebytfbiyrz th {
   border-style: none;
 }
 
-#chgcnvjuyr p {
+#ebytfbiyrz p {
   margin: 0;
   padding: 0;
 }
 
-#chgcnvjuyr .gt_table {
+#ebytfbiyrz .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -431,12 +444,12 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-left-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_caption {
+#ebytfbiyrz .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#chgcnvjuyr .gt_title {
+#ebytfbiyrz .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -448,7 +461,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-bottom-width: 0;
 }
 
-#chgcnvjuyr .gt_subtitle {
+#ebytfbiyrz .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -460,7 +473,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-top-width: 0;
 }
 
-#chgcnvjuyr .gt_heading {
+#ebytfbiyrz .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -472,13 +485,13 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-right-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_bottom_border {
+#ebytfbiyrz .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_col_headings {
+#ebytfbiyrz .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -493,7 +506,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-right-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_col_heading {
+#ebytfbiyrz .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -513,7 +526,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   overflow-x: hidden;
 }
 
-#chgcnvjuyr .gt_column_spanner_outer {
+#ebytfbiyrz .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -525,15 +538,15 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   padding-right: 4px;
 }
 
-#chgcnvjuyr .gt_column_spanner_outer:first-child {
+#ebytfbiyrz .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#chgcnvjuyr .gt_column_spanner_outer:last-child {
+#ebytfbiyrz .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#chgcnvjuyr .gt_column_spanner {
+#ebytfbiyrz .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -545,11 +558,11 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   width: 100%;
 }
 
-#chgcnvjuyr .gt_spanner_row {
+#ebytfbiyrz .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#chgcnvjuyr .gt_group_heading {
+#ebytfbiyrz .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -575,7 +588,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   text-align: left;
 }
 
-#chgcnvjuyr .gt_empty_group_heading {
+#ebytfbiyrz .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -590,15 +603,15 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   vertical-align: middle;
 }
 
-#chgcnvjuyr .gt_from_md > :first-child {
+#ebytfbiyrz .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#chgcnvjuyr .gt_from_md > :last-child {
+#ebytfbiyrz .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#chgcnvjuyr .gt_row {
+#ebytfbiyrz .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -617,7 +630,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   overflow-x: hidden;
 }
 
-#chgcnvjuyr .gt_stub {
+#ebytfbiyrz .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -630,7 +643,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   padding-right: 5px;
 }
 
-#chgcnvjuyr .gt_stub_row_group {
+#ebytfbiyrz .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -644,15 +657,15 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   vertical-align: top;
 }
 
-#chgcnvjuyr .gt_row_group_first td {
+#ebytfbiyrz .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#chgcnvjuyr .gt_row_group_first th {
+#ebytfbiyrz .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#chgcnvjuyr .gt_summary_row {
+#ebytfbiyrz .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -662,16 +675,16 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   padding-right: 5px;
 }
 
-#chgcnvjuyr .gt_first_summary_row {
+#ebytfbiyrz .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_first_summary_row.thick {
+#ebytfbiyrz .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#chgcnvjuyr .gt_last_summary_row {
+#ebytfbiyrz .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -681,7 +694,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-bottom-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_grand_summary_row {
+#ebytfbiyrz .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -691,7 +704,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   padding-right: 5px;
 }
 
-#chgcnvjuyr .gt_first_grand_summary_row {
+#ebytfbiyrz .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -701,7 +714,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-top-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_last_grand_summary_row_top {
+#ebytfbiyrz .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -711,11 +724,11 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-bottom-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_striped {
+#ebytfbiyrz .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#chgcnvjuyr .gt_table_body {
+#ebytfbiyrz .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -724,7 +737,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-bottom-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_footnotes {
+#ebytfbiyrz .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -738,7 +751,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-right-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_footnote {
+#ebytfbiyrz .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -747,7 +760,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   padding-right: 5px;
 }
 
-#chgcnvjuyr .gt_sourcenotes {
+#ebytfbiyrz .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -761,7 +774,7 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   border-right-color: #D3D3D3;
 }
 
-#chgcnvjuyr .gt_sourcenote {
+#ebytfbiyrz .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -769,72 +782,72 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
   padding-right: 5px;
 }
 
-#chgcnvjuyr .gt_left {
+#ebytfbiyrz .gt_left {
   text-align: left;
 }
 
-#chgcnvjuyr .gt_center {
+#ebytfbiyrz .gt_center {
   text-align: center;
 }
 
-#chgcnvjuyr .gt_right {
+#ebytfbiyrz .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#chgcnvjuyr .gt_font_normal {
+#ebytfbiyrz .gt_font_normal {
   font-weight: normal;
 }
 
-#chgcnvjuyr .gt_font_bold {
+#ebytfbiyrz .gt_font_bold {
   font-weight: bold;
 }
 
-#chgcnvjuyr .gt_font_italic {
+#ebytfbiyrz .gt_font_italic {
   font-style: italic;
 }
 
-#chgcnvjuyr .gt_super {
+#ebytfbiyrz .gt_super {
   font-size: 65%;
 }
 
-#chgcnvjuyr .gt_footnote_marks {
+#ebytfbiyrz .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#chgcnvjuyr .gt_asterisk {
+#ebytfbiyrz .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#chgcnvjuyr .gt_indent_1 {
+#ebytfbiyrz .gt_indent_1 {
   text-indent: 5px;
 }
 
-#chgcnvjuyr .gt_indent_2 {
+#ebytfbiyrz .gt_indent_2 {
   text-indent: 10px;
 }
 
-#chgcnvjuyr .gt_indent_3 {
+#ebytfbiyrz .gt_indent_3 {
   text-indent: 15px;
 }
 
-#chgcnvjuyr .gt_indent_4 {
+#ebytfbiyrz .gt_indent_4 {
   text-indent: 20px;
 }
 
-#chgcnvjuyr .gt_indent_5 {
+#ebytfbiyrz .gt_indent_5 {
   text-indent: 25px;
 }
 
-#chgcnvjuyr .katex-display {
+#ebytfbiyrz .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#chgcnvjuyr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ebytfbiyrz div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -868,24 +881,24 @@ gtag('config', 'G-PK8EEJETTK', { 'anonymize_ip': true});
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>name_dissect <span class="ot">&lt;-</span> <span class="cf">function</span>(name) {</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(stringr<span class="sc">::</span><span class="fu">str_glue</span>(<span class="st">"My Chinese name: {name}."</span>))</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="sc">==</span> <span class="st">"吴"</span>) {</span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>    stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="ot">=</span> <span class="st">"吾"</span> <span class="co"># same pronunciation</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  }</span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(stringr<span class="sc">::</span><span class="fu">str_glue</span>(<span class="st">"The Chinese characters with the same pronunciation: {name}."</span>))</span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="sc">==</span> <span class="st">"吾"</span>) {</span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>    stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="ot">=</span> <span class="st">"i or me, "</span> <span class="co"># 9 characters</span></span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>  }</span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">10</span>, <span class="dv">10</span>) <span class="sc">==</span> <span class="st">"康"</span>) {</span>
-<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>    stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">10</span>, <span class="dv">10</span>) <span class="ot">=</span> <span class="st">"health or healthy"</span></span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>  }</span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(stringr<span class="sc">::</span><span class="fu">str_glue</span>(<span class="st">"So the meaning of my Chinese name in English: {name}."</span>))</span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="fu">name_dissect</span>(<span class="st">"吴康"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>name_dissect <span class="ot">&lt;-</span> <span class="cf">function</span>(name) {</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(stringr<span class="sc">::</span><span class="fu">str_glue</span>(<span class="st">"My Chinese name: {name}."</span>))</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="sc">==</span> <span class="st">"吴"</span>) {</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="ot">=</span> <span class="st">"吾"</span> <span class="co"># same pronunciation</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(stringr<span class="sc">::</span><span class="fu">str_glue</span>(<span class="st">"The Chinese characters with the same pronunciation: {name}."</span>))</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="sc">==</span> <span class="st">"吾"</span>) {</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">1</span>, <span class="dv">1</span>) <span class="ot">=</span> <span class="st">"i or me, "</span> <span class="co"># 9 characters</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">10</span>, <span class="dv">10</span>) <span class="sc">==</span> <span class="st">"康"</span>) {</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    stringr<span class="sc">::</span><span class="fu">str_sub</span>(name, <span class="dv">10</span>, <span class="dv">10</span>) <span class="ot">=</span> <span class="st">"health or healthy"</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>(stringr<span class="sc">::</span><span class="fu">str_glue</span>(<span class="st">"So the meaning of my Chinese name in English: {name}."</span>))</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a><span class="fu">name_dissect</span>(<span class="st">"吴康"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>My Chinese name: 吴康.
@@ -1023,51 +1036,51 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> tibble<span class="sc">::</span><span class="fu">tibble</span>(</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">Num =</span> <span class="fu">c</span>(<span class="dv">5</span><span class="sc">:</span><span class="dv">1</span>),</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">Grant_category =</span> <span class="fu">c</span>(</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"General Science and Technology Plan Project of Putuo District, Zhoushan City"</span>,</span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Medical guidance by the Shanghai Science and Technology Commission"</span>,</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"National Key Research and Development Program"</span>,</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"National Natural Science Foundation for Youth"</span>,</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Shanghai Science and Technology Commission for Youth"</span>),</span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">Grant_num =</span> <span class="fu">c</span>(</span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2023YB003"</span>, <span class="st">"18411970700"</span>, <span class="st">"2018YFD0500900"</span>, </span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>    <span class="st">"81301407"</span>, <span class="st">"12ZR1448200"</span>),</span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>  <span class="at">Project_leader =</span> <span class="fu">c</span>(</span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rep</span>(<span class="st">"Kang Wu"</span>, <span class="dv">2</span>), </span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Kang Wu (sub-project 3)"</span>, </span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rep</span>(<span class="st">"Kang Wu"</span>, <span class="dv">2</span>)),</span>
-<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">Duration =</span> <span class="fu">c</span>(</span>
-<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2023-01 ~ 2025-06"</span>, </span>
-<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2018-09 ~ 2021-09"</span>, </span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2018-06 ~ 2021-09"</span>, </span>
-<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2014-01 ~ 2016-12"</span>, </span>
-<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2012-10 ~ 2015-09"</span>),</span>
-<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>  <span class="at">Funding_RMB =</span> <span class="fu">c</span>(<span class="st">"12"</span>, <span class="st">"20"</span>, <span class="st">"47 of 1263"</span>, <span class="st">"23"</span>, <span class="st">"10"</span>)</span>
-<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span> </span>
-<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>  gt<span class="sc">::</span><span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> tibble<span class="sc">::</span><span class="fu">tibble</span>(</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">Num =</span> <span class="fu">c</span>(<span class="dv">5</span><span class="sc">:</span><span class="dv">1</span>),</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">Grant_category =</span> <span class="fu">c</span>(</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"General Science and Technology Plan Project of Putuo District, Zhoushan City"</span>,</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Medical guidance by the Shanghai Science and Technology Commission"</span>,</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"National Key Research and Development Program"</span>,</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"National Natural Science Foundation for Youth"</span>,</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Shanghai Science and Technology Commission for Youth"</span>),</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">Grant_num =</span> <span class="fu">c</span>(</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2023YB003"</span>, <span class="st">"18411970700"</span>, <span class="st">"2018YFD0500900"</span>, </span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>    <span class="st">"81301407"</span>, <span class="st">"12ZR1448200"</span>),</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  <span class="at">Project_leader =</span> <span class="fu">c</span>(</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rep</span>(<span class="st">"Kang Wu"</span>, <span class="dv">2</span>), </span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Kang Wu (sub-project 3)"</span>, </span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rep</span>(<span class="st">"Kang Wu"</span>, <span class="dv">2</span>)),</span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">Duration =</span> <span class="fu">c</span>(</span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2023-01 ~ 2025-06"</span>, </span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2018-09 ~ 2021-09"</span>, </span>
+<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2018-06 ~ 2021-09"</span>, </span>
+<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2014-01 ~ 2016-12"</span>, </span>
+<span id="cb5-21"><a href="#cb5-21" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2012-10 ~ 2015-09"</span>),</span>
+<span id="cb5-22"><a href="#cb5-22" aria-hidden="true" tabindex="-1"></a>  <span class="at">Funding_RMB =</span> <span class="fu">c</span>(<span class="st">"12"</span>, <span class="st">"20"</span>, <span class="st">"47 of 1263"</span>, <span class="st">"23"</span>, <span class="st">"10"</span>)</span>
+<span id="cb5-23"><a href="#cb5-23" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-25"><a href="#cb5-25" aria-hidden="true" tabindex="-1"></a>df <span class="sc">|&gt;</span> </span>
+<span id="cb5-26"><a href="#cb5-26" aria-hidden="true" tabindex="-1"></a>  gt<span class="sc">::</span><span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="rqfzxbvvyw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#rqfzxbvvyw table {
+<div id="jtrabynwey" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#jtrabynwey table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#rqfzxbvvyw thead, #rqfzxbvvyw tbody, #rqfzxbvvyw tfoot, #rqfzxbvvyw tr, #rqfzxbvvyw td, #rqfzxbvvyw th {
+#jtrabynwey thead, #jtrabynwey tbody, #jtrabynwey tfoot, #jtrabynwey tr, #jtrabynwey td, #jtrabynwey th {
   border-style: none;
 }
 
-#rqfzxbvvyw p {
+#jtrabynwey p {
   margin: 0;
   padding: 0;
 }
 
-#rqfzxbvvyw .gt_table {
+#jtrabynwey .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1093,12 +1106,12 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-left-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_caption {
+#jtrabynwey .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#rqfzxbvvyw .gt_title {
+#jtrabynwey .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1110,7 +1123,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-bottom-width: 0;
 }
 
-#rqfzxbvvyw .gt_subtitle {
+#jtrabynwey .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1122,7 +1135,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-top-width: 0;
 }
 
-#rqfzxbvvyw .gt_heading {
+#jtrabynwey .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1134,13 +1147,13 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-right-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_bottom_border {
+#jtrabynwey .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_col_headings {
+#jtrabynwey .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1155,7 +1168,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-right-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_col_heading {
+#jtrabynwey .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1175,7 +1188,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   overflow-x: hidden;
 }
 
-#rqfzxbvvyw .gt_column_spanner_outer {
+#jtrabynwey .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1187,15 +1200,15 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   padding-right: 4px;
 }
 
-#rqfzxbvvyw .gt_column_spanner_outer:first-child {
+#jtrabynwey .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#rqfzxbvvyw .gt_column_spanner_outer:last-child {
+#jtrabynwey .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#rqfzxbvvyw .gt_column_spanner {
+#jtrabynwey .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1207,11 +1220,11 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   width: 100%;
 }
 
-#rqfzxbvvyw .gt_spanner_row {
+#jtrabynwey .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#rqfzxbvvyw .gt_group_heading {
+#jtrabynwey .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1237,7 +1250,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   text-align: left;
 }
 
-#rqfzxbvvyw .gt_empty_group_heading {
+#jtrabynwey .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1252,15 +1265,15 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   vertical-align: middle;
 }
 
-#rqfzxbvvyw .gt_from_md > :first-child {
+#jtrabynwey .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#rqfzxbvvyw .gt_from_md > :last-child {
+#jtrabynwey .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#rqfzxbvvyw .gt_row {
+#jtrabynwey .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1279,7 +1292,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   overflow-x: hidden;
 }
 
-#rqfzxbvvyw .gt_stub {
+#jtrabynwey .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1292,7 +1305,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   padding-right: 5px;
 }
 
-#rqfzxbvvyw .gt_stub_row_group {
+#jtrabynwey .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1306,15 +1319,15 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   vertical-align: top;
 }
 
-#rqfzxbvvyw .gt_row_group_first td {
+#jtrabynwey .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#rqfzxbvvyw .gt_row_group_first th {
+#jtrabynwey .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#rqfzxbvvyw .gt_summary_row {
+#jtrabynwey .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1324,16 +1337,16 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   padding-right: 5px;
 }
 
-#rqfzxbvvyw .gt_first_summary_row {
+#jtrabynwey .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_first_summary_row.thick {
+#jtrabynwey .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#rqfzxbvvyw .gt_last_summary_row {
+#jtrabynwey .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1343,7 +1356,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-bottom-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_grand_summary_row {
+#jtrabynwey .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1353,7 +1366,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   padding-right: 5px;
 }
 
-#rqfzxbvvyw .gt_first_grand_summary_row {
+#jtrabynwey .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1363,7 +1376,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-top-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_last_grand_summary_row_top {
+#jtrabynwey .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1373,11 +1386,11 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-bottom-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_striped {
+#jtrabynwey .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#rqfzxbvvyw .gt_table_body {
+#jtrabynwey .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1386,7 +1399,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-bottom-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_footnotes {
+#jtrabynwey .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1400,7 +1413,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-right-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_footnote {
+#jtrabynwey .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1409,7 +1422,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   padding-right: 5px;
 }
 
-#rqfzxbvvyw .gt_sourcenotes {
+#jtrabynwey .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1423,7 +1436,7 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   border-right-color: #D3D3D3;
 }
 
-#rqfzxbvvyw .gt_sourcenote {
+#jtrabynwey .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1431,72 +1444,72 @@ So the meaning of my Chinese name in English: i or me, health or healthy.</code>
   padding-right: 5px;
 }
 
-#rqfzxbvvyw .gt_left {
+#jtrabynwey .gt_left {
   text-align: left;
 }
 
-#rqfzxbvvyw .gt_center {
+#jtrabynwey .gt_center {
   text-align: center;
 }
 
-#rqfzxbvvyw .gt_right {
+#jtrabynwey .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#rqfzxbvvyw .gt_font_normal {
+#jtrabynwey .gt_font_normal {
   font-weight: normal;
 }
 
-#rqfzxbvvyw .gt_font_bold {
+#jtrabynwey .gt_font_bold {
   font-weight: bold;
 }
 
-#rqfzxbvvyw .gt_font_italic {
+#jtrabynwey .gt_font_italic {
   font-style: italic;
 }
 
-#rqfzxbvvyw .gt_super {
+#jtrabynwey .gt_super {
   font-size: 65%;
 }
 
-#rqfzxbvvyw .gt_footnote_marks {
+#jtrabynwey .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#rqfzxbvvyw .gt_asterisk {
+#jtrabynwey .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#rqfzxbvvyw .gt_indent_1 {
+#jtrabynwey .gt_indent_1 {
   text-indent: 5px;
 }
 
-#rqfzxbvvyw .gt_indent_2 {
+#jtrabynwey .gt_indent_2 {
   text-indent: 10px;
 }
 
-#rqfzxbvvyw .gt_indent_3 {
+#jtrabynwey .gt_indent_3 {
   text-indent: 15px;
 }
 
-#rqfzxbvvyw .gt_indent_4 {
+#jtrabynwey .gt_indent_4 {
   text-indent: 20px;
 }
 
-#rqfzxbvvyw .gt_indent_5 {
+#jtrabynwey .gt_indent_5 {
   text-indent: 25px;
 }
 
-#rqfzxbvvyw .katex-display {
+#jtrabynwey .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#rqfzxbvvyw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#jtrabynwey div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
