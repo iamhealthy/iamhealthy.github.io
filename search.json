@@ -130,7 +130,7 @@
     "href": "books.html",
     "title": "Kang Wu/吴康",
     "section": "",
-    "text": "\"images/tidyplots_cover_v1.2.0.png\" |&gt; fs::file_size()\n\ntidyplots_cover &lt;- \"images/tidyplots_cover_v1.2.0.png\" |&gt; \n  magick::image_read() |&gt; \n  magick::image_resize(\"500x\") |&gt; \n  magick::image_write(\"images/tidyplots_cover_v1.2.0_resize.png\")\n\n\"images/tidyplots_cover_v1.2.0_resize.png\" |&gt; fs::file_size()"
+    "text": "Code\n\"images/tidyplots_cover_v1.2.0.png\" |&gt; fs::file_size()\n\ntidyplots_cover &lt;- \"images/tidyplots_cover_v1.2.0.png\" |&gt; \n  magick::image_read() |&gt; \n  magick::image_resize(\"500x\") |&gt; \n  magick::image_write(\"images/tidyplots_cover_v1.2.0_resize.png\")\n\n\"images/tidyplots_cover_v1.2.0_resize.png\" |&gt; fs::file_size()"
   },
   {
     "objectID": "books.html#tidyplots-publication-ready-plots-for-scientific-papers-a-cookbook",
