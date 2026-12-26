@@ -4,21 +4,21 @@
     "href": "tools.html",
     "title": "Kang Wu/吴康",
     "section": "",
-    "text": "The goal of qprat is to account for technical inter-image intensity variations in multiplexed tissue imaging (MTI) and calculate raw image-specific thresholds that can be used by QuPath for cellular and pixel classifications."
+    "text": "Code\nfs::file_copy(\"d:/8_tak/qprat/man/figures/logo.svg\", \"images/qprat_logo.svg\", overwrite = TRUE)\n\n\n\n\n\n\n\nThe goal of qprat is to account for technical inter-image intensity variations in multiplexed tissue imaging (MTI) and calculate raw image-specific thresholds that can be used by QuPath for cellular and pixel classifications."
   },
   {
     "objectID": "tools.html#qprat",
     "href": "tools.html#qprat",
     "title": "Kang Wu/吴康",
     "section": "",
-    "text": "The goal of qprat is to account for technical inter-image intensity variations in multiplexed tissue imaging (MTI) and calculate raw image-specific thresholds that can be used by QuPath for cellular and pixel classifications."
+    "text": "Code\nfs::file_copy(\"d:/8_tak/qprat/man/figures/logo.svg\", \"images/qprat_logo.svg\", overwrite = TRUE)\n\n\n\n\n\n\n\nThe goal of qprat is to account for technical inter-image intensity variations in multiplexed tissue imaging (MTI) and calculate raw image-specific thresholds that can be used by QuPath for cellular and pixel classifications."
   },
   {
     "objectID": "tools.html#themetidyxy",
     "href": "tools.html#themetidyxy",
     "title": "Kang Wu/吴康",
     "section": "themetidyxy",
-    "text": "themetidyxy\n\n\n\n\n\nThe goal of themetidyxy is to add X and/or Y axis(es) grid lines to the default function tidyplots::theme_tidyplot()."
+    "text": "themetidyxy\n\n\nCode\nfs::file_copy(\"d:/8_tak/themetidyxy/man/figures/logo.svg\", \"images/themetidyxy_logo.svg\", overwrite = TRUE)\n\n\n\n\n\n\n\nThe goal of themetidyxy is to add X and/or Y axis(es) grid lines to the default function tidyplots::theme_tidyplot()."
   },
   {
     "objectID": "nutrition.html",
